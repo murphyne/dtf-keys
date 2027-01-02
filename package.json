@@ -9,7 +9,7 @@
   "devDependencies": {
     "@rollup/plugin-virtual": "^3.1.0",
     "chai": "^6.3.0",
-    "fast-check": "^4.11.0",
+    "fast-check": "^5.0.1",
     "rollup": "^5.2.1",
     "selenium-webdriver": "^4.54.0",
     "sinon": "^22.1.0"
